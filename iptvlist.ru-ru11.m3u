@@ -3,7 +3,7 @@
 https://cdn8.1internet.tv/dash-live3/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1 tvg-id="Xrossia1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/1280px-Russia-1.svg.png" fallback-parom="stream0706",Россия 1 HD
 https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
-#EXTINF:-1 tvg-id="rtr-planeta-eu" tvg-logo="https://i.imgur.com/0YEahxs.png",РТР Планета
+#EXTINF:-1 tvg-id="rtr-planeta-eu" tvg-logo="https://i.imgur.com/0YEahxs.png" fallback-parom="stream0713",РТР Планета
 https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
 #EXTINF:-1 tvg-id="tv-rus" tvg-logo="https://bem-media.de/wp-content/uploads/02_TVRUS.png" fallback-parom="stream0704",TVRUS HD
 http://dummy/stream409.m3u8
@@ -13,7 +13,7 @@ http://dummy/stream336.m3u8
 parom://stream0768
 #EXTINF:-1 tvg-id="domaschnij" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Domashniy_tv_logo.svg/250px-Domashniy_tv_logo.svg.png" fallback-viks="https://live.viks.tv/337-domashniy.html",Домашний
 parom://stream0688
-#EXTINF:-1 tvg-id="tnt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_tnt.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original",ТНТ HD
+#EXTINF:-1 tvg-id="tnt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_tnt.png?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original" fallback-parom="stream0711",ТНТ HD
 parom://stream0699
 #EXTINF:-1 tvg-id="russkij-roman" tvg-logo="https://rusroman.ru/favIcons/android-chrome-192x192.png" fallback-viks="https://live.viks.tv/026622-russkiy-roman.html",Русский роман HD
 parom://stream0771
@@ -23,31 +23,31 @@ parom://stream0666
 parom://stream0667
 #EXTINF:-1 tvg-id="ntv" tvg-logo="http://epg.it999.ru/img2/2001.png" fallback-parom="stream0697",НТВ HD
 https://cdn.ntv.ru/ntv0/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="ntv-xit" tvg-logo="http://epg.it999.ru/img2/2041.png",НТВ-ХИТ
+#EXTINF:-1 tvg-id="ntv-xit" tvg-logo="http://epg.it999.ru/img2/2041.png" fallback-parom="stream0715",НТВ-ХИТ
 https://cdn.ntv.ru/th_hit/index.m3u8
-#EXTINF:-1 tvg-id="ntv-serial" tvg-logo="http://epg.it999.ru/img2/1754.png",НТВ Сериал
+#EXTINF:-1 tvg-id="ntv-serial" tvg-logo="http://epg.it999.ru/img2/1754.png" fallback-parom="stream0717",НТВ Сериал
 https://cdn.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="ntv-pravo" tvg-logo="http://epg.it999.ru/img2/1753.png",НТВ Право
+#EXTINF:-1 tvg-id="ntv-pravo" tvg-logo="http://epg.it999.ru/img2/1753.png" fallback-parom="stream0719",НТВ Право
 https://cdn.ntv.ru/th_pravo/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="DasErste.de" tvg-id="DasErste.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/daserstehd.png",Das Erste HD
+#EXTINF:-1 tvg-name="DasErste.de" tvg-id="DasErste.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/daserstehd.png" fallback-parom="stream0721",Das Erste HD
 https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
-#EXTINF:-1 tvg-name="ZDF.de" tvg-id="ZDF.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfhd.png",ZDF HD
+#EXTINF:-1 tvg-name="ZDF.de" tvg-id="ZDF.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfhd.png" fallback-parom="stream0723",ZDF HD
 https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
-#EXTINF:-1 tvg-name="ndr.de" tvg-id="ndr.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/ndrhd.png",NDR HD
+#EXTINF:-1 tvg-name="ndr.de" tvg-id="ndr.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/ndrhd.png" fallback-parom="stream0725",NDR HD
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
-#EXTINF:-1 tvg-name="WDRFernsehen.de" tvg-id="WDRFernsehen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/wdrhd.png",WDR HD
+#EXTINF:-1 tvg-name="WDRFernsehen.de" tvg-id="WDRFernsehen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/wdrhd.png" fallback-parom="stream0727",WDR HD
 https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
-#EXTINF:-1 tvg-name="MDRSachsen.de" tvg-id="MDRSachsen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/mdrhd.png",MDR HD
+#EXTINF:-1 tvg-name="MDRSachsen.de" tvg-id="MDRSachsen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/mdrhd.png" fallback-parom="stream0729",MDR HD
 https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
-#EXTINF:-1 tvg-name="Sat.1" tvg-id="sat1.de",Sat.1
+#EXTINF:-1 tvg-name="Sat.1" tvg-id="sat1.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Sat.1_logo.svg/512px-Sat.1_logo.svg.png" fallback-parom="stream0731",Sat.1
 parom://stream0600
-#EXTINF:-1 tvg-name="RTL" tvg-id="rtl.de",RTL
+#EXTINF:-1 tvg-name="RTL" tvg-id="rtl.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/RTL_Logo_2021.svg/512px-RTL_Logo_2021.svg.png" fallback-parom="stream0733",RTL
 parom://stream0763
-#EXTINF:-1 tvg-name="RTL II" tvg-id="rtl2.de",RTL II
+#EXTINF:-1 tvg-name="RTL II" tvg-id="rtl2.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/RTLZWEI_Logo_2023.svg/512px-RTLZWEI_Logo_2023.svg.png" fallback-parom="stream0735",RTL II
 parom://stream0597
-#EXTINF:-1 tvg-name="ProSieben" tvg-id="prosieben.de",ProSieben
+#EXTINF:-1 tvg-name="ProSieben" tvg-id="prosieben.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/ProSieben_Logo.svg/512px-ProSieben_Logo.svg.png" fallback-parom="stream0737",ProSieben
 parom://stream0764
-#EXTINF:-1 tvg-name="Kabel Eins" tvg-id="kabel1.de",Kabel Eins
+#EXTINF:-1 tvg-name="Kabel Eins" tvg-id="kabel1.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Kabel_Eins_Logo.svg/512px-Kabel_Eins_Logo.svg.png" fallback-parom="stream0739",Kabel Eins
 parom://stream0595
-#EXTINF:-1 tvg-name="VOX" tvg-id="vox.de",VOX
+#EXTINF:-1 tvg-name="VOX" tvg-id="vox.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/VOX_Logo.svg/512px-VOX_Logo.svg.png" fallback-parom="stream0741",VOX
 parom://stream0765
