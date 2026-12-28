@@ -29,25 +29,25 @@ https://cdn.ntv.ru/th_hit/index.m3u8
 https://cdn.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ntv-pravo" tvg-logo="http://epg.it999.ru/img2/1753.png" fallback-parom="stream0719",НТВ Право
 https://cdn.ntv.ru/th_pravo/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="DasErste.de" tvg-id="DasErste.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/daserstehd.png" fallback-parom="stream0721",Das Erste HD
+#EXTINF:-1 tvg-name="DasErste.de" tvg-id="DasErste.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/daserstehd.png",Das Erste HD
 https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
-#EXTINF:-1 tvg-name="ZDF.de" tvg-id="ZDF.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfhd.png" fallback-parom="stream0723",ZDF HD
+#EXTINF:-1 tvg-name="ZDF.de" tvg-id="ZDF.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfhd.png",ZDF HD
 https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
-#EXTINF:-1 tvg-name="ndr.de" tvg-id="ndr.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/ndrhd.png" fallback-parom="stream0725",NDR HD
+#EXTINF:-1 tvg-name="ndr.de" tvg-id="ndr.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/ndrhd.png",NDR HD
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
-#EXTINF:-1 tvg-name="WDRFernsehen.de" tvg-id="WDRFernsehen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/wdrhd.png" fallback-parom="stream0727",WDR HD
+#EXTINF:-1 tvg-name="WDRFernsehen.de" tvg-id="WDRFernsehen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/wdrhd.png",WDR HD
 https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
-#EXTINF:-1 tvg-name="MDRSachsen.de" tvg-id="MDRSachsen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/mdrhd.png" fallback-parom="stream0729",MDR HD
+#EXTINF:-1 tvg-name="MDRSachsen.de" tvg-id="MDRSachsen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/mdrhd.png",MDR HD
 https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
-#EXTINF:-1 tvg-name="Sat1.de" tvg-id="Sat1.de" tvg-logo="https://logos.zattic.com/logos/e386fb79e4081e57f17d/black/84x48.png" fallback-parom="stream0600",Sat.1
+#EXTINF:-1 tvg-name="Sat1.de" tvg-id="Sat1.de" tvg-logo="https://logos.zattic.com/logos/e386fb79e4081e57f17d/black/84x48.png",Sat.1
 parom://stream0600
-#EXTINF:-1 tvg-name="RTL.de" tvg-id="RTL.de" tvg-logo="https://logos.zattic.com/logos/7fd01611525196632f0e/black/84x48.png" fallback-parom="stream0763",RTL
+#EXTINF:-1 tvg-name="RTL.de" tvg-id="RTL.de" tvg-logo="https://logos.zattic.com/logos/7fd01611525196632f0e/black/84x48.png",RTL
 parom://stream0763
-#EXTINF:-1 tvg-name="RTL2.de" tvg-id="RTL2.de" tvg-logo="https://logos.zattic.com/logos/f1b4fee6fe18ac1edcb7/black/84x48.png" fallback-parom="stream0597",RTL II
+#EXTINF:-1 tvg-name="RTL2.de" tvg-id="RTL2.de" tvg-logo="https://logos.zattic.com/logos/f1b4fee6fe18ac1edcb7/black/84x48.png",RTL II
 parom://stream0597
-#EXTINF:-1 tvg-name="ProSieben.de" tvg-id="ProSieben.de" tvg-logo="https://logos.zattic.com/logos/cf21b9c4ae5283719148/black/84x48.png" fallback-parom="stream0764",ProSieben
+#EXTINF:-1 tvg-name="ProSieben.de" tvg-id="ProSieben.de" tvg-logo="https://logos.zattic.com/logos/cf21b9c4ae5283719148/black/84x48.png",ProSieben
 parom://stream0764
-#EXTINF:-1 tvg-name="KabelEins.de" tvg-id="KabelEins.de" tvg-logo="https://logos.zattic.com/logos/21e79568b21a3b7327f9/black/84x48.png" fallback-parom="stream0595",Kabel Eins
+#EXTINF:-1 tvg-name="KabelEins.de" tvg-id="KabelEins.de" tvg-logo="https://logos.zattic.com/logos/21e79568b21a3b7327f9/black/84x48.png",Kabel Eins
 parom://stream0595
-#EXTINF:-1 tvg-name="VOX.de" tvg-id="VOX.de" tvg-logo="https://logos.zattic.com/logos/4b0cfaa168687b408544/black/84x48.png" fallback-parom="stream0765",VOX
+#EXTINF:-1 tvg-name="VOX.de" tvg-id="VOX.de" tvg-logo="https://logos.zattic.com/logos/4b0cfaa168687b408544/black/84x48.png",VOX
 parom://stream0765
