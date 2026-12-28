@@ -29,3 +29,15 @@ https://cdn.ntv.ru/th_hit/index.m3u8
 https://cdn.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ntv-pravo" tvg-logo="http://epg.it999.ru/img2/1753.png",НТВ Право
 https://cdn.ntv.ru/th_pravo/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Sat1.de" fallback-parom="stream0600",Sat.1
+parom://stream0600
+#EXTINF:-1 tvg-id="RTL.de" fallback-parom="stream0763",RTL
+parom://stream0763
+#EXTINF:-1 tvg-id="RTL2.de" fallback-parom="stream0597",RTL II
+parom://stream0597
+#EXTINF:-1 tvg-id="ProSieben.de" fallback-parom="stream0764",ProSieben
+parom://stream0764
+#EXTINF:-1 tvg-id="KabelEins.de" fallback-parom="stream0595",Kabel Eins
+parom://stream0595
+#EXTINF:-1 tvg-id="VOX.de" fallback-parom="stream0765",VOX
+parom://stream0765
