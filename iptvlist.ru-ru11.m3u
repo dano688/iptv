@@ -39,15 +39,15 @@ https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
 https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
 #EXTINF:-1 tvg-name="MDRSachsen.de" tvg-id="MDRSachsen.de" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/mdrhd.png" fallback-parom="stream0729",MDR HD
 https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
-#EXTINF:-1 tvg-name="Sat1.de" tvg-id="Sat1.de" tvg-logo="https://raw.githubusercontent.com/dano688/iptv/main/logos/sat1.png" fallback-parom="stream0600",Sat.1
+#EXTINF:-1 tvg-name="Sat1.de" tvg-id="Sat1.de" tvg-logo="https://logos.zattic.com/logos/e386fb79e4081e57f17d/black/84x48.png" fallback-parom="stream0600",Sat.1
 parom://stream0600
-#EXTINF:-1 tvg-name="RTL.de" tvg-id="RTL.de" tvg-logo="https://raw.githubusercontent.com/dano688/iptv/main/logos/rtl.png" fallback-parom="stream0763",RTL
+#EXTINF:-1 tvg-name="RTL.de" tvg-id="RTL.de" tvg-logo="https://logos.zattic.com/logos/b8ce5301fd63060bf740/black/84x48.png" fallback-parom="stream0763",RTL
 parom://stream0763
-#EXTINF:-1 tvg-name="RTL2.de" tvg-id="RTL2.de" tvg-logo="https://raw.githubusercontent.com/dano688/iptv/main/logos/rtl2.png" fallback-parom="stream0597",RTL II
+#EXTINF:-1 tvg-name="RTL2.de" tvg-id="RTL2.de" tvg-logo="https://logos.zattic.com/logos/fa880b5397d246ebcdf6/black/84x48.png" fallback-parom="stream0597",RTL II
 parom://stream0597
-#EXTINF:-1 tvg-name="ProSieben.de" tvg-id="ProSieben.de" tvg-logo="https://raw.githubusercontent.com/dano688/iptv/main/logos/prosieben.png" fallback-parom="stream0764",ProSieben
+#EXTINF:-1 tvg-name="ProSieben.de" tvg-id="ProSieben.de" tvg-logo="https://logos.zattic.com/logos/7d70f907fd2e4cf55db4/black/84x48.png" fallback-parom="stream0764",ProSieben
 parom://stream0764
-#EXTINF:-1 tvg-name="KabelEins.de" tvg-id="KabelEins.de" tvg-logo="https://raw.githubusercontent.com/dano688/iptv/main/logos/kabeleins.png" fallback-parom="stream0595",Kabel Eins
+#EXTINF:-1 tvg-name="KabelEins.de" tvg-id="KabelEins.de" tvg-logo="https://logos.zattic.com/logos/e9d89641d8840cb52400/black/84x48.png" fallback-parom="stream0595",Kabel Eins
 parom://stream0595
-#EXTINF:-1 tvg-name="VOX.de" tvg-id="VOX.de" tvg-logo="https://raw.githubusercontent.com/dano688/iptv/main/logos/vox.png" fallback-parom="stream0765",VOX
+#EXTINF:-1 tvg-name="VOX.de" tvg-id="VOX.de" tvg-logo="https://logos.zattic.com/logos/161c7e8fb0e83a8f6c7a/black/84x48.png" fallback-parom="stream0765",VOX
 parom://stream0765
